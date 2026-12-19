@@ -1,0 +1,13 @@
+fixed_A exit_code=0 finished 10:42:47
+fixed_B exit_code=0 finished 10:55:35
+runtime_pol0 exit_code=0 finished 11:08:14
+runtime_pol3 exit_code=0 finished 11:19:10
+runtime_pol0 directive=ExtraTimingOpt exit_code=0 finished 11:49:10
+runtime_pol0 directive=WLDrivenBlockPlacement exit_code=0 finished 12:19:14
+runtime_pol0 directive=ExtraNetDelay_high exit_code=0 finished 14:19:50
+fixed_A directive=ExtraTimingOpt exit_code=0 finished 16:48:22
+fixed_A directive=WLDrivenBlockPlacement exit_code=0 finished 16:51:33
+fixed_A directive=ExtraNetDelay_high exit_code=0 finished 16:54:37
+fixed_B directive=ExtraTimingOpt exit_code=0 finished 16:59:00
+fixed_B directive=WLDrivenBlockPlacement exit_code=0 finished 17:02:38
+fixed_B directive=ExtraNetDelay_high exit_code=0 finished 17:06:12

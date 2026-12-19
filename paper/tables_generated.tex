@@ -1,0 +1,86 @@
+\begin{table}[!t]
+\caption{Post-route results, Artix-7 XC7A100T, 100~MHz target, Vivado 2025.2, BTB policy~0, identical flow for all builds (WNS/WHS in ns).}
+\label{tab:ppa}
+\centering\scriptsize\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{llrrrr}
+\toprule
+Build & Directive & WNS & WHS & LUT & FF  \\
+\midrule
+Fixed A (4-bit) & Explore & 0.179 & 0.081 & 2\,228 & 4\,090 \\
+Fixed A (4-bit) & ExtraTimingOpt & 0.228 & 0.052 & 2\,226 & 4\,090 \\
+Fixed A (4-bit) & WLDriven & $-$0.047 & 0.065 & 2\,228 & 4\,090 \\
+Fixed A (4-bit) & ExtraNetDelay\_high & 0.052 & 0.065 & 2\,225 & 4\,090 \\
+Fixed B (8-bit) & Explore & 0.035 & 0.027 & 2\,389 & 4\,804 \\
+Fixed B (8-bit) & ExtraTimingOpt & 0.137 & 0.041 & 2\,401 & 4\,804 \\
+Fixed B (8-bit) & WLDriven & 0.250 & 0.082 & 2\,390 & 4\,804 \\
+Fixed B (8-bit) & ExtraNetDelay\_high & 0.317 & 0.050 & 2\,395 & 4\,804 \\
+Runtime & Explore & $-$0.288 & 0.026 & 2\,875 & 5\,160 \\
+Runtime & ExtraTimingOpt & $-$0.040 & 0.057 & 2\,881 & 5\,160 \\
+Runtime & WLDriven & 0.055 & 0.026 & 2\,876 & 5\,160 \\
+Runtime & ExtraNetDelay\_high & 0.081 & 0.122 & 2\,876 & 5\,160 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[!t]
+\caption{Sequential ablation of the redirect-priority gate and GHR repair. Controlled test: Mode~B, 1\,010 expected branches; CoreMark: two branches in flight. The branch-count row diagnoses event conservation; 75-to-97 is not an accuracy comparison because the first run omits one branch.}
+\label{tab:defects}
+\centering\footnotesize
+\begin{tabular}{p{2.45cm}p{2.75cm}rr}
+\toprule
+Comparison & Measure & Before fix & After fix  \\
+\midrule
+Redirect gate off/on & Mispredictions, controlled & 75 & 97 \\
+ & Observed branches$^\dagger$ & 1\,009 & 1\,010 \\
+\multicolumn{4}{p{0.96\columnwidth}}{\scriptsize $^\dagger$ The count is the number of observed branch events; the gate-disabled run omits one expected event, so the two miss counts are not directly comparable.}\\
+\midrule
+Snapshot/current GHR & Mispredictions, controlled & 97 & 20 \\
+ & CoreMark miss rate (\%), Mode A & 19.59 & 16.16 \\
+ & CoreMark miss rate (\%), Mode B & 24.12 & 15.41 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[!t]
+\caption{Conditional-branch miss rate (\%) on real programs at equal 2\,632-bit storage, two older branches in flight. Bold marks the exact minimum from integer event counts; displayed rates are rounded to two decimals. The practical-tie comparison in the text is separate: the best HybridBP mode is compared pairwise with bimodal using a 0.05-percentage-point threshold.}
+\label{tab:real}
+\centering\footnotesize
+\begin{tabular}{lrrrr}
+\toprule
+Workload & bimodal & gshare-12 & HybridBP-A & HybridBP-B  \\
+\midrule
+CoreMark & \textbf{7.95} & 8.55 & 16.16 & 15.41 \\
+aha-mont64 & 23.94 & \textbf{13.55} & 25.70 & 29.48 \\
+crc32 & 0.10 & 0.12 & \textbf{0.10} & 0.10 \\
+edn & 3.23 & \textbf{2.93} & 3.16 & 2.93 \\
+huffbench & 15.36 & \textbf{14.37} & 18.93 & 21.10 \\
+matmult-int & 4.92 & 4.98 & 4.91 & \textbf{4.91} \\
+md5sum & 5.23 & \textbf{1.73} & 7.46 & 4.18 \\
+nsichneu & \textbf{10.79} & 13.96 & 13.87 & 15.89 \\
+picojpeg & \textbf{6.51} & 7.61 & 12.54 & 15.69 \\
+qrduino & \textbf{25.09} & 28.26 & 27.01 & 29.68 \\
+slre & 8.05 & \textbf{5.32} & 14.03 & 16.60 \\
+statemate & \textbf{2.14} & 2.16 & 8.85 & 4.28 \\
+ud & 28.28 & \textbf{6.00} & 33.91 & 29.14 \\
+\midrule
+Mean (13) & 10.89 & 8.43 & 14.36 & 14.57 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[!t]
+\caption{CoreMark (first 100\,000 branches after startup), miss rate (\%) versus table-entry count (not equal storage), with two branches in flight. A HybridBP entry holds 41~bits; each bimodal/gshare counter holds 2~bits.}
+\label{tab:sweep}
+\centering\footnotesize
+\begin{tabular}{rrrrr}
+\toprule
+Entries & bimodal & gshare-8 & gshare-12 & HybridBP-B  \\
+\midrule
+64 & 10.94 & 16.36 & 16.36 & 16.16 \\
+128 & 9.81 & 12.96 & 12.96 & 13.70 \\
+256 & 9.09 & 11.74 & 11.74 & 12.69 \\
+512 & 8.24 & 9.39 & 9.94 & 10.60 \\
+1024 & 8.24 & 8.78 & 9.06 & 9.88 \\
+\bottomrule
+\end{tabular}
+\end{table}

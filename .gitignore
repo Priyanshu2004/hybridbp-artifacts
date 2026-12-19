@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Vivado / XSim generated files
+.Xil/
+xsim.dir/
+sim_out/
+*.jou
+*.pb
+*.wdb
+*.vcd
+*.dcp
+*.rpt.tmp
+
+# LaTeX build intermediates (keep paper/*.pdf)
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.fls
+paper/*.fdb_latexmk
+paper/*.synctex.gz
+paper/*.toc
+paper/*.blg
+paper/*.bbl
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

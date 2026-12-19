@@ -1,0 +1,17 @@
+variant,redirect_gate,mode,btb_policy,cycles,branches,mispredictions,btb_redirects,final_x1,final_x3,final_x5
+baseline,0,0,0,3005,1009,36,762,0,250,10
+baseline,0,1,0,3159,1009,75,831,0,250,10
+baseline,1,0,0,2998,1010,34,758,0,250,10
+baseline,1,1,0,3248,1010,97,837,0,250,10
+wb_only,0,0,0,3005,1009,36,762,0,250,10
+wb_only,0,1,0,3159,1009,75,831,0,250,10
+wb_only,1,0,0,2998,1010,34,758,0,250,10
+wb_only,1,1,0,3248,1010,97,837,0,250,10
+metadata_only,0,0,0,3005,1009,36,762,0,250,10
+metadata_only,0,1,0,3159,1009,75,831,0,250,10
+metadata_only,1,0,0,2998,1010,34,758,0,250,10
+metadata_only,1,1,0,3248,1010,97,837,0,250,10
+wb_plus_metadata,0,0,0,3005,1009,36,762,0,250,10
+wb_plus_metadata,0,1,0,3159,1009,75,831,0,250,10
+wb_plus_metadata,1,0,0,2998,1010,34,758,0,250,10
+wb_plus_metadata,1,1,0,3248,1010,97,837,0,250,10

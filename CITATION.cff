@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software or its accompanying data, please cite the HybridBP manuscript and acknowledge the project authors."
+title: "HybridBP: Defect-Driven Evaluation of a Runtime-Selectable Perceptron Branch Predictor for Embedded RISC-V Cores"
+type: software
+version: "5.3.6"
+date-released: 2026-12-19
+authors:
+  - family-names: Purohit
+    given-names: Priyanshu
+    affiliation: Department of Electrical Engineering, Indian Institute of Technology Kanpur
+  - family-names: Panwar
+    given-names: Uday
+    affiliation: Indian Institute of Information Technology Vadodara

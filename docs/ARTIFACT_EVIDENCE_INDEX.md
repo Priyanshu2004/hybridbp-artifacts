@@ -1,0 +1,23 @@
+# HybridBP v5.3.6 — artifact evidence index
+
+This index maps the principal manuscript claims to the files supplied in the separate review artifact package. It distinguishes rerunnable software/data checks from evidence that is historical or owner-run.
+
+| Manuscript claim / item | Supporting files | How to inspect or rerun | Boundary
+|---|---|---|---|
+| RTL architecture and predictor integration | `rtl/compactNovelBP_hybrid_clean.v`, `rtl/riscv_7stage_clean.v`, `rtl/hybridbp_release_top.v`, `rtl/nexys_a7_hybridbp_release.xdc` | Inspect source; use Vivado 2025.2 project flow as documented | No new synthesis/PPA is claimed in this package refresh. |
+| Predictor directed tests | `sim/tb_runtime_mode_directed.v`, `sim/run_xsim_regression.bat` | Run the Windows launcher in Vivado 2025.2 Tcl Shell | Owner-provided earlier PASS output; raw `sim_out/*.log` files were not archived. |
+| Core-level runtime-mode/history oracle checks | `sim/tb_core_runtime_mode.v`, `results/raw/task12_arch_verified_2x3.csv`, `results/raw/task12_rtl_curghr_restore.csv` | Run XSim launcher; inspect CSVs for 12 mode/policy/RTL cases | The CSVs document observed outcome/architecture results; they are directed tests, not formal proof. |
+| Table I hardware cost and timing | `ppa_reports/ppa_summary.csv`, `ppa_reports/run_status.txt`, `ppa_reports/rtl_precheck.txt`, `ppa_reports/README.md` | Inspect archived summaries/status | Historical Vivado 2025.2 evidence; exact Tcl driver and per-run detailed reports/checkpoints are not present. |
+| Table II redirect-gate and GHR ablations | `results/raw/task11_ablation.csv`, `results/raw/task12_rtl_curghr_restore.csv`, `paper/tables_generated.tex` | `python scripts/gen_tables.py`; `python scripts/number_audit.py` | 1,009/1,010 branch count diagnoses event conservation; the 75/97 miss counts are not a like-for-like accuracy comparison. |
+| Table III equal-storage real-workload results | `results/raw/results_real_traces.csv`, `data/traces/TRACE_MANIFEST.csv` | Inspect exact event counts; run trace scripts where applicable | Compressed branch-event inputs are not included in this public candidate; only the manifest and derived CSVs are supplied. The traces are RV64 Linux/QEMU-derived and are not the 32-bit core's full fetch stream. |
+| Table IV same-entry-count sensitivity | `results/raw/sweep_mine.csv`, `paper/tables_generated.tex` | `python scripts/gen_tables.py`; `python scripts/number_audit.py` | This varies entry count, not equal storage. |
+| Warm-up sensitivity in Section V-E | `results/warmup_comparison_verified.csv`, `scripts/run_warmup_check.py`, `data/traces/TRACE_MANIFEST.csv` | `python scripts/run_warmup_check.py --traces-dir data/traces --out results/warmup_comparison_verified.csv` | Per-workload CSV rates are rounded to two decimals; compressed trace inputs are omitted from this public candidate, so the warm-up run requires separately authorized inputs. |
+| Constructed distance diagnostic in Section V-F | `results/raw/distance_verify.csv`, `paper/fig_distance.pdf`, `scripts/plot_distance_figure.py` | `python scripts/plot_distance_figure.py` | Four-seed constructed experiment only; no general workload advantage or automatic mode-selection claim. |
+| `aha-mont64` loopback-bypass diagnostic | `results/loopback_bypass_aha_mont64.csv`, `scripts/run_loopback_bypass_diagnostic.py` | `python scripts/run_loopback_bypass_diagnostic.py --help` then run using documented options | Python model-only; not RTL, XSim, or Vivado evidence. |
+| Python regression | `tests/run_canonical_regression.py`, `tests/test_model_and_runtime_mode.py`, `tests/test_source_contracts.py`, `tests/test_data_integrity.py` | `python tests/run_canonical_regression.py` | 29 checks in the current package. |
+| Numerical audit and generated tables | `scripts/number_audit.py`, `scripts/gen_tables.py`, `results/number_audit.txt`, `paper/tables_generated.tex` | Run both scripts from project root | Checks compare manuscript-reported quantities against preserved CSV/PPA evidence. |
+| Trace-file integrity | `data/traces/TRACE_MANIFEST.csv`, `scripts/validate_trace_manifest.py` | `python scripts/validate_trace_manifest.py` | The manifest documents expected hashes and event counts; compressed traces, original ELFs, sources and full QEMU logs are not bundled in this public candidate. |
+
+## Claims intentionally not retained in the v5.3.6 manuscript
+
+The previously stated 6.6--14.5% oracle phase-boundary gain and the 35-FF sampling-controller result were removed because the corresponding raw result files and experiment scripts were not present in the project archive available for this review. They should only be restored if their source code, raw outputs, and reproduction procedure are added and audited.

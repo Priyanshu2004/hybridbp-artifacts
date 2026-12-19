@@ -1,0 +1,8 @@
+predictor,variant,state_bits,branches,mispredictions,miss_rate_pct
+HybridBP-A,loopback,2632,120000,30839,25.699166666666667
+HybridBP-B,loopback,2632,120000,35372,29.476666666666667
+HybridBP-A,direct_read,1480,120000,29914,24.928333333333335
+HybridBP-B,direct_read,1480,120000,34844,29.036666666666665
+bimodal,matched_baseline,1480,120000,28723,23.935833333333335
+gshare-8,matched_baseline,1480,120000,25131,20.9425
+gshare-12,matched_baseline,1480,120000,19948,16.623333333333335

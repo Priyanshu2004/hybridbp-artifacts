@@ -1,0 +1,6 @@
+OK   fix 1 (redirect gate ~id_redirect) present
+OK   fix 2 (GHR shifts from current ghr) present
+sha256 f16505ba24fe5484 rtl/riscv_7stage_clean.v
+sha256 acf1f6faf72ea57f rtl/compactNovelBP_hybrid_clean.v
+sha256 33ee824383064d2c rtl/hybridbp_release_top.v
+sha256 31af46ee69b79812 rtl/nexys_a7_hybridbp_release.xdc

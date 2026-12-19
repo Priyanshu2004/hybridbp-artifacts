@@ -1,0 +1,14 @@
+folder,build,kind,history,btb_policy,vivado,directive,phys_opt,WNS,TNS,setup_fail,WHS,THS,hold_fail,LUT,FF,BRAM,DSP,pred_LUT,pred_FF,power_W,dyn_W,static_W,power_confidence,saif
+fixed_A,fixed_A@pol0,0,4,0,2025.2,Explore,"disabled (matched flow, all builds)",0.179,0.000,0,0.081,0.000,0,2228,4090,0,0,1025,1604,0.140,0.043,0.097,Medium,---
+fixed_A__ExtraNetDelay_high,fixed_A@pol0/ExtraNetDelay_high,0,4,0,2025.2,ExtraNetDelay_high,"disabled (matched flow, all builds)",0.052,0.000,0,0.065,0.000,0,2225,4090,0,0,1022,1604,0.140,0.042,0.097,Medium,---
+fixed_A__ExtraTimingOpt,fixed_A@pol0/ExtraTimingOpt,0,4,0,2025.2,ExtraTimingOpt,"disabled (matched flow, all builds)",0.228,0.000,0,0.052,0.000,0,2226,4090,0,0,1023,1604,0.142,0.045,0.097,Medium,---
+fixed_A__WLDrivenBlockPlacement,fixed_A@pol0/WLDrivenBlockPlacement,0,4,0,2025.2,WLDrivenBlockPlacement,"disabled (matched flow, all builds)",-0.047,-0.183,9,0.065,0.000,0,2228,4090,0,0,1025,1604,0.139,0.042,0.097,Medium,---
+fixed_B,fixed_B@pol0,1,8,0,2025.2,Explore,"disabled (matched flow, all builds)",0.035,0.000,0,0.027,0.000,0,2389,4804,0,0,1170,2312,0.141,0.044,0.097,Medium,---
+fixed_B__ExtraNetDelay_high,fixed_B@pol0/ExtraNetDelay_high,1,8,0,2025.2,ExtraNetDelay_high,"disabled (matched flow, all builds)",0.317,0.000,0,0.050,0.000,0,2395,4804,0,0,1176,2312,0.139,0.042,0.097,Medium,---
+fixed_B__ExtraTimingOpt,fixed_B@pol0/ExtraTimingOpt,1,8,0,2025.2,ExtraTimingOpt,"disabled (matched flow, all builds)",0.137,0.000,0,0.041,0.000,0,2401,4804,0,0,1182,2312,0.145,0.048,0.097,Medium,---
+fixed_B__WLDrivenBlockPlacement,fixed_B@pol0/WLDrivenBlockPlacement,1,8,0,2025.2,WLDrivenBlockPlacement,"disabled (matched flow, all builds)",0.250,0.000,0,0.082,0.000,0,2390,4804,0,0,1171,2312,0.141,0.044,0.097,Medium,---
+runtime_pol0,runtime@pol0,2,8,0,2025.2,Explore,"disabled (matched flow, all builds)",-0.288,-8.436,116,0.026,0.000,0,2875,5160,0,0,1672,2632,0.152,0.055,0.097,Medium,---
+runtime_pol0__ExtraNetDelay_high,runtime@pol0/ExtraNetDelay_high,2,8,0,2025.2,ExtraNetDelay_high,"disabled (matched flow, all builds)",0.081,0.000,0,0.122,0.000,0,2876,5160,0,0,1673,2632,0.152,0.054,0.097,Medium,---
+runtime_pol0__ExtraTimingOpt,runtime@pol0/ExtraTimingOpt,2,8,0,2025.2,ExtraTimingOpt,"disabled (matched flow, all builds)",-0.040,-0.040,1,0.057,0.000,0,2881,5160,0,0,1676,2632,0.156,0.058,0.097,Medium,---
+runtime_pol0__WLDrivenBlockPlacement,runtime@pol0/WLDrivenBlockPlacement,2,8,0,2025.2,WLDrivenBlockPlacement,"disabled (matched flow, all builds)",0.055,0.000,0,0.026,0.000,0,2876,5160,0,0,1673,2632,0.152,0.054,0.097,Medium,---
+runtime_pol3,runtime@pol3,2,8,3,2025.2,Explore,"disabled (matched flow, all builds)",-0.141,-4.204,93,0.053,0.000,0,2876,5160,0,0,1673,2632,0.154,0.056,0.097,Medium,---

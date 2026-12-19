@@ -1,0 +1,63 @@
+trace,predictor,delay,branches,mispredictions,miss_pct,startup_branches_skipped,storage_note
+coremark,bimodal,0,587117,46523,7.92,26000,2632 bits (baselines)
+coremark,bimodal,2,587117,46668,7.95,26000,2632 bits (baselines)
+coremark,gshare8,0,587117,45822,7.8,26000,2632 bits (baselines)
+coremark,gshare8,2,587117,48960,8.34,26000,2632 bits (baselines)
+coremark,gshare12,0,587117,42082,7.17,26000,2632 bits (baselines)
+coremark,gshare12,2,587117,50186,8.55,26000,2632 bits (baselines)
+coremark,HybridBP-A (fixed RTL),0,587117,83049,14.15,26000,HybridBP 2632 bits incl. loopback copy
+coremark,HybridBP-A (fixed RTL),2,587117,94882,16.16,26000,HybridBP 2632 bits incl. loopback copy
+coremark,HybridBP-B (fixed RTL),0,587117,80669,13.74,26000,HybridBP 2632 bits incl. loopback copy
+coremark,HybridBP-B (fixed RTL),2,587117,90493,15.41,26000,HybridBP 2632 bits incl. loopback copy
+coremark,"HybridBP-A (old RTL, snapshot restore)",2,587117,115017,19.59,26000,HybridBP 2632 bits incl. loopback copy
+coremark,"HybridBP-B (old RTL, snapshot restore)",2,587117,141633,24.12,26000,HybridBP 2632 bits incl. loopback copy
+coremark,"PC-indexed gated perceptron, 4-bit history",2,587117,118309,20.15,26000,HybridBP 2632 bits incl. loopback copy
+coremark,"PC-indexed gated perceptron, 8-bit history",2,587117,118064,20.11,26000,HybridBP 2632 bits incl. loopback copy
+embench_nsichneu,bimodal,2,120000,12947,10.79,26000,2632 bits (baselines)
+embench_nsichneu,gshare12,2,120000,16752,13.96,26000,2632 bits (baselines)
+embench_nsichneu,HybridBP-A (fixed RTL),2,120000,16640,13.87,26000,HybridBP 2632 bits incl. loopback copy
+embench_nsichneu,HybridBP-B (fixed RTL),2,120000,19070,15.89,26000,HybridBP 2632 bits incl. loopback copy
+embench_crc32,bimodal,2,120000,121,0.1,26000,2632 bits (baselines)
+embench_crc32,gshare12,2,120000,145,0.12,26000,2632 bits (baselines)
+embench_crc32,HybridBP-A (fixed RTL),2,120000,118,0.1,26000,HybridBP 2632 bits incl. loopback copy
+embench_crc32,HybridBP-B (fixed RTL),2,120000,119,0.1,26000,HybridBP 2632 bits incl. loopback copy
+embench_matmult-int,bimodal,2,120000,5902,4.92,26000,2632 bits (baselines)
+embench_matmult-int,gshare12,2,120000,5978,4.98,26000,2632 bits (baselines)
+embench_matmult-int,HybridBP-A (fixed RTL),2,120000,5894,4.91,26000,HybridBP 2632 bits incl. loopback copy
+embench_matmult-int,HybridBP-B (fixed RTL),2,120000,5888,4.91,26000,HybridBP 2632 bits incl. loopback copy
+embench_edn,bimodal,2,120000,3872,3.23,26000,2632 bits (baselines)
+embench_edn,gshare12,2,120000,3513,2.93,26000,2632 bits (baselines)
+embench_edn,HybridBP-A (fixed RTL),2,120000,3795,3.16,26000,HybridBP 2632 bits incl. loopback copy
+embench_edn,HybridBP-B (fixed RTL),2,120000,3516,2.93,26000,HybridBP 2632 bits incl. loopback copy
+embench_aha-mont64,bimodal,2,120000,28723,23.94,26000,2632 bits (baselines)
+embench_aha-mont64,gshare12,2,120000,16258,13.55,26000,2632 bits (baselines)
+embench_aha-mont64,HybridBP-A (fixed RTL),2,120000,30839,25.7,26000,HybridBP 2632 bits incl. loopback copy
+embench_aha-mont64,HybridBP-B (fixed RTL),2,120000,35372,29.48,26000,HybridBP 2632 bits incl. loopback copy
+embench_md5sum,bimodal,2,120000,6276,5.23,26000,2632 bits (baselines)
+embench_md5sum,gshare12,2,120000,2080,1.73,26000,2632 bits (baselines)
+embench_md5sum,HybridBP-A (fixed RTL),2,120000,8957,7.46,26000,HybridBP 2632 bits incl. loopback copy
+embench_md5sum,HybridBP-B (fixed RTL),2,120000,5014,4.18,26000,HybridBP 2632 bits incl. loopback copy
+embench_slre,bimodal,2,120000,9655,8.05,26000,2632 bits (baselines)
+embench_slre,gshare12,2,120000,6384,5.32,26000,2632 bits (baselines)
+embench_slre,HybridBP-A (fixed RTL),2,120000,16831,14.03,26000,HybridBP 2632 bits incl. loopback copy
+embench_slre,HybridBP-B (fixed RTL),2,120000,19918,16.6,26000,HybridBP 2632 bits incl. loopback copy
+embench_ud,bimodal,2,120000,33941,28.28,26000,2632 bits (baselines)
+embench_ud,gshare12,2,120000,7204,6.0,26000,2632 bits (baselines)
+embench_ud,HybridBP-A (fixed RTL),2,120000,40691,33.91,26000,HybridBP 2632 bits incl. loopback copy
+embench_ud,HybridBP-B (fixed RTL),2,120000,34969,29.14,26000,HybridBP 2632 bits incl. loopback copy
+embench_statemate,bimodal,2,120000,2573,2.14,26000,2632 bits (baselines)
+embench_statemate,gshare12,2,120000,2589,2.16,26000,2632 bits (baselines)
+embench_statemate,HybridBP-A (fixed RTL),2,120000,10618,8.85,26000,HybridBP 2632 bits incl. loopback copy
+embench_statemate,HybridBP-B (fixed RTL),2,120000,5132,4.28,26000,HybridBP 2632 bits incl. loopback copy
+embench_huffbench,bimodal,2,120000,18436,15.36,26000,2632 bits (baselines)
+embench_huffbench,gshare12,2,120000,17241,14.37,26000,2632 bits (baselines)
+embench_huffbench,HybridBP-A (fixed RTL),2,120000,22710,18.93,26000,HybridBP 2632 bits incl. loopback copy
+embench_huffbench,HybridBP-B (fixed RTL),2,120000,25323,21.1,26000,HybridBP 2632 bits incl. loopback copy
+embench_qrduino,bimodal,2,120000,30102,25.09,26000,2632 bits (baselines)
+embench_qrduino,gshare12,2,120000,33911,28.26,26000,2632 bits (baselines)
+embench_qrduino,HybridBP-A (fixed RTL),2,120000,32410,27.01,26000,HybridBP 2632 bits incl. loopback copy
+embench_qrduino,HybridBP-B (fixed RTL),2,120000,35614,29.68,26000,HybridBP 2632 bits incl. loopback copy
+embench_picojpeg,bimodal,2,120000,7807,6.51,26000,2632 bits (baselines)
+embench_picojpeg,gshare12,2,120000,9131,7.61,26000,2632 bits (baselines)
+embench_picojpeg,HybridBP-A (fixed RTL),2,120000,15051,12.54,26000,HybridBP 2632 bits incl. loopback copy
+embench_picojpeg,HybridBP-B (fixed RTL),2,120000,18828,15.69,26000,HybridBP 2632 bits incl. loopback copy
